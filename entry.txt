@@ -1,0 +1,1 @@
+Postmortem complete: the agent responsible for this loss has been identified. It was me. I have already forgiven myself.
